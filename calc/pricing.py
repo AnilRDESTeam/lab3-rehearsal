@@ -7,4 +7,6 @@ def apply_discount(price, percent):
 
 
 def add_shipping(price, fee=50):
+    if fee < 0:
+        raise ValueError("fee must not be negative")
     return price + fee
