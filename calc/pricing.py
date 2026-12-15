@@ -10,5 +10,5 @@ def add_shipping(price, fee=50):
     if fee < 0:
         raise ValueError("fee must not be negative")
     return price + fee
-def free_shipping(price, treshold=1000):
-    return price >= treshold
+def free_shipping(price, threshold=1000):
+    return price >= threshold
